@@ -2,6 +2,7 @@
 alias sl='ls'
 alias dc='cd'
 alias iv='vi'
+alias vi='nvim'
 
 alias ..='cd ..'
 alias ....='cd ../../'
