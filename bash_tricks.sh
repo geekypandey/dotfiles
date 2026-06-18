@@ -1,4 +1,4 @@
-# common mistypes
+# common mistypes 
 alias sl='ls'
 alias dc='cd'
 alias iv='vi'
